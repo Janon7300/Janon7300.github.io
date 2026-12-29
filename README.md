@@ -4,13 +4,13 @@ Personal developer portfolio hosted with GitHub Pages.
 
 ## Pages
 
-- `/` — editable personal profile
-- `/projects/` — project index designed to grow beyond one project
+- `/` — cosmic homepage matching the edited 5-section Figma layout (`Welcome` / `Who i am` / `My Project` / `What I Work With` / `Contact & Support`), crisp inline SVG icons (no emojis), continuous scroll-gliding orbits, interactive cursor aura, constellation lines, stardust trail, click ripples, and glass-card spotlight/tilt. Its styling, motion, and imagery live in `assets/cosmos.css`, `assets/cosmos.js`, and `assets/cosmos/`.
+- `/projects/` — cosmic project index designed to grow beyond one project (uses unified cosmic `assets/site.css` and `assets/site.js`)
 - `/projects/checknuaykit/` — full Check Nuay Kit product case study
 - `/projects/expressnon/` — expressnon peer-to-peer transfer case study
 - `/projects/image-lens/` — Image Lens browser extension case study
 
-Personal placeholder copy and the profile image slot are marked with HTML comments in `index.html`. Shared colors, typography, layout, and responsive behavior live in `assets/site.css`; reveal and interaction motion live in `assets/site.js`.
+The homepage uses `assets/cosmos.css` and `assets/cosmos.js`, while `/projects/` and all case-study pages share the matching cosmic theme in `assets/site.css` and `assets/site.js` (with `assets/cosmos/galaxy-bg.png` and `assets/cosmos/janon-avatar.png`).
 
 ## Featured projects
 
